@@ -1,6 +1,6 @@
 # OpenPvsNP — live project activity
 
-Generated: 2026-12-30T09:16:16.443502+00:00
+Generated: 2026-12-31T09:20:21.180514+00:00
 
 > This is an activity snapshot, not a mathematical verification report.
 
